@@ -1,0 +1,2 @@
+#!/bin/bash
+gh auth token 2>/dev/null || echo "FAIL"
