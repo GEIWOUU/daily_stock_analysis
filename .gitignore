@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific - secrets
+.env
+.env.local
+*.key
+*.pem
+credentials.json
+
+# Project specific - runtime data
+data/*.db
+logs/*.log
+reports/*.md
+data/market_review.lock
+
+# Apps
+apps/dsa-web/node_modules/
+apps/dsa-web/dist/
+apps/dsa-desktop/node_modules/
+apps/dsa-desktop/dist/
+apps/dsa-desktop/out/
+
+# Claude / AI
+.claude/reviews/
+
+# Docker
+docker-compose.override.yml
